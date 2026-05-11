@@ -2,6 +2,6 @@
   "rmse_n": NaN,
   "peak_shift_cm1": NaN,
   "band_error": NaN,
-  "figure_path": "outputs\\figs\\fig1_forward_model_sanity.png",
+  "figure_path": "outputs/figs/fig1_forward_model_sanity.png",
   "reference_available": false
 }

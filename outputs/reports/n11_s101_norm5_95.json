@@ -6,30 +6,30 @@
     5.0,
     95.0
   ],
-  "threshold": 0.5222390514842672,
+  "threshold": 0.6312651600849465,
   "metrics": {
     "routing_sic_consistency_pct": 0.00693576378595553,
     "routing_si_consistency_pct": 0.006935763785960293,
     "routing_fp_rate": 0.0,
     "routing_fn_rate": NaN,
     "single_sic_consistency_pct": 0.00693576378595553,
-    "multi_sic_consistency_pct": 0.24684583198720583,
+    "multi_sic_consistency_pct": 0.24628429576696365,
     "single_si_consistency_pct": 0.006935763785960293,
-    "multi_si_consistency_pct": 0.46590209022392204
+    "multi_si_consistency_pct": 0.46635921006286013
   },
   "runtime_metrics": {
-    "routing_runtime_per_spectrum_sec": 0.0012651000001824286,
-    "single_runtime_per_spectrum_sec": 0.0012301500000830856,
-    "multi_runtime_per_spectrum_sec": 0.004927149999275571,
-    "routing_total_runtime_sec": 0.0050604000007297145,
-    "single_total_runtime_sec": 0.0049206000003323425,
-    "multi_total_runtime_sec": 0.019708599997102283,
-    "speedup_vs_always_multi": 3.8946723567821286
+    "routing_runtime_per_spectrum_sec": 0.00415499474979697,
+    "single_runtime_per_spectrum_sec": 0.004109860999733428,
+    "multi_runtime_per_spectrum_sec": 0.016418968000152745,
+    "routing_total_runtime_sec": 0.01661997899918788,
+    "single_total_runtime_sec": 0.01643944399893371,
+    "multi_total_runtime_sec": 0.06567587200061098,
+    "speedup_vs_always_multi": 3.951621840425922
   },
   "route_stats": {
-    "calibration_routed_to_multi_ratio": 0.8229166666666666,
+    "calibration_routed_to_multi_ratio": 0.5714285714285714,
     "benchmark_routed_to_multi_ratio": 0.0,
-    "calibrated_threshold_raw": 0.4222390514842672,
+    "calibrated_threshold_raw": 0.5312651600849465,
     "deployment_threshold_shift": 0.1
   }
 }

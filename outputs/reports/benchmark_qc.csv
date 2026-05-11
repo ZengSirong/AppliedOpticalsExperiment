@@ -1,0 +1,5 @@
+sample_id,material_type,incident_angle_deg,num_points,monotonic_wavenumber,nan_ratio,reflectance_min,reflectance_max,source_file
+dataset_a,sic,10.0,7469,True,0.0,0.0,0.9538499492,D:\MathModelB\附件1.xlsx
+dataset_a,sic,15.0,7469,True,0.0,0.0,1.0273935520000002,D:\MathModelB\附件2.xlsx
+dataset_b,si,10.0,7469,True,0.0,0.0,0.7980197440000001,D:\MathModelB\附件3.xlsx
+dataset_b,si,15.0,7469,True,0.0,0.0,0.9148944351,D:\MathModelB\附件4.xlsx

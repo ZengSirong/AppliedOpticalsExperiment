@@ -1,0 +1,4 @@
+base_config: benchmark.yaml
+
+ablation:
+  constant_index_n: 2.6

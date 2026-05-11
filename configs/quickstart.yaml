@@ -1,0 +1,16 @@
+base_config: benchmark.yaml
+
+solver:
+  max_iter: 80
+  tol: 1.0e-6
+
+repeat:
+  noise_seeds: [11]
+  split_seeds: [101]
+  normalization_schemes:
+    - [5, 95]
+
+synthetic:
+  num_samples: 24
+  poisson_scale: 2200.0
+  gaussian_std: 0.012

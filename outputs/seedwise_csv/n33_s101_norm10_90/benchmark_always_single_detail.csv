@@ -1,0 +1,5 @@
+sample_id,material_type,incident_angle_deg,q_value,f_norm,v_norm,route_label,thickness_single_um,thickness_multi_um,thickness_final_um,runtime_single_sec,runtime_multi_sec,runtime_final_sec,obj_single,obj_multi,true_label,pred_label,error_proxy,error_type
+dataset_a,sic,10.0,0.5,0.0,1.0,single,1.1655039562680551,,1.1655039562680551,3.9999940781854093e-07,,0.001198800000565825,,,,,,na
+dataset_a,sic,15.0,0.5063678806071316,0.01273576121426319,1.0,single,1.165584795672793,,1.165584795672793,3.9999940781854093e-07,,0.0010985000008076895,,,,,,na
+dataset_b,si,10.0,0.0,0.0,0.0,single,0.7361077618535086,,0.7361077618535086,3.9999940781854093e-07,,0.001173200000266661,,,,,,na
+dataset_b,si,15.0,0.0,0.0,0.0,single,0.7361588183196588,,0.7361588183196588,3.9999940781854093e-07,,0.0011687999995046994,,,,,,na

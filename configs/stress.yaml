@@ -1,0 +1,6 @@
+base_config: benchmark.yaml
+
+stress:
+  snr_list: [1.0, 0.8, 0.6, 0.4, 0.3]
+  drift_list: [0.02, 0.05, 0.10, 0.15, 0.20]
+  fringe_loss_list: [0.0, 0.1, 0.2, 0.3, 0.4]

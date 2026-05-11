@@ -1,0 +1,15 @@
+base_config: benchmark.yaml
+
+synthetic:
+  num_samples: 120
+  thickness_min_um: 5.0
+  thickness_max_um: 50.0
+  incident_angles_deg: [10.0, 15.0]
+  material_type: "sic"
+  poisson_scale: 3000.0
+  gaussian_std: 0.012
+  drift_strength: 0.03
+  fringe_removal_ratio: 0.08
+  ils_sigma_points: 2.5
+  train_ratio: 0.6
+  val_ratio: 0.2

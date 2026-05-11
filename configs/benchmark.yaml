@@ -1,0 +1,125 @@
+paths:
+  benchmark_data_dir: .
+  synthetic_data_dir: data/synthetic
+  output_dir: outputs
+
+benchmark:
+  file_glob: "*.xlsx"
+  default_material_cycle: ["sic", "si"]
+  file_specs:
+    - path: "附件1.xlsx"
+      sample_id: "dataset_a"
+      material_type: "sic"
+      incident_angle_deg: 10
+    - path: "附件2.xlsx"
+      sample_id: "dataset_a"
+      material_type: "sic"
+      incident_angle_deg: 15
+    - path: "附件3.xlsx"
+      sample_id: "dataset_b"
+      material_type: "si"
+      incident_angle_deg: 10
+    - path: "附件4.xlsx"
+      sample_id: "dataset_b"
+      material_type: "si"
+      incident_angle_deg: 15
+  common_grid_points: 2500
+  k_resample_points: 4096
+  reference_optical_constants: ""
+
+preprocess:
+  poly_order: 2
+  sg_window_length: 31
+  sg_polyorder: 3
+  reststrahlen_center_cm1: 797.0
+  suppression_sigma_cm1: 10.0
+
+dispersion:
+  epsilon_inf: 6.7
+  plasma_freq: 0.0
+  plasma_gamma: 2.0
+  phonon_params:
+    - strength: 3.0
+      to_cm1: 797.7
+      gamma_cm1: 6.0
+    - strength: 0.4
+      to_cm1: 972.0
+      gamma_cm1: 8.0
+
+router:
+  w_f: 0.5
+  w_v: 0.5
+  percentile_low: 5.0
+  percentile_high: 95.0
+  lambda_fp: 1.0
+  lambda_fn: 2.0
+  threshold_grid_size: 201
+  improvement_margin: 0.1
+  deployment_threshold_shift: 0.10
+
+solver:
+  optimizer_name: L-BFGS-B
+  thickness_min_um: 1.0
+  thickness_max_um: 200.0
+  max_iter: 300
+  tol: 1.0e-7
+  init_from_single_beam: true
+
+repeat:
+  noise_seeds: [11, 22, 33, 44, 55]
+  split_seeds: [101, 202, 303, 404, 505]
+  normalization_schemes:
+    - [1, 99]
+    - [5, 95]
+    - [10, 90]
+
+synthetic:
+  num_samples: 80
+  thickness_min_um: 5.0
+  thickness_max_um: 50.0
+  incident_angles_deg: [10.0, 15.0]
+  material_type: "sic"
+  poisson_scale: 2500.0
+  gaussian_std: 0.01
+  drift_strength: 0.02
+  fringe_removal_ratio: 0.05
+  ils_sigma_points: 2.0
+  train_ratio: 0.6
+  val_ratio: 0.2
+
+ablation:
+  constant_index_n: 2.6
+
+sensitivity:
+  threshold_shifts: [-0.10, -0.05, 0.0, 0.05, 0.10]
+  threshold_shifts_extreme: [-0.20, -0.15, 0.15, 0.20]
+  weight_pairs:
+    - [0.2, 0.8]
+    - [0.4, 0.6]
+    - [0.5, 0.5]
+    - [0.6, 0.4]
+    - [0.8, 0.2]
+  weight_pairs_extreme:
+    - [0.95, 0.05]
+    - [0.90, 0.10]
+    - [0.10, 0.90]
+    - [0.05, 0.95]
+  sigma_list: [5.0, 10.0, 15.0, 20.0]
+  sigma_list_extreme: [2.0, 30.0, 40.0]
+  normalization_list:
+    - [1, 99]
+    - [5, 95]
+    - [10, 90]
+    - [20, 80]
+  normalization_list_extreme:
+    - [25, 75]
+    - [0.5, 99.5]
+  cost_ratios:
+    - [1, 1]
+    - [2, 1]
+    - [3, 1]
+
+stress:
+  snr_list: [1.0, 0.8, 0.6, 0.4]
+  drift_list: [0.02, 0.05, 0.10, 0.15]
+  fringe_loss_list: [0.0, 0.1, 0.2, 0.3]
